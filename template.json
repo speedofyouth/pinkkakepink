@@ -1,0 +1,27 @@
+{
+  "magic": "my-ideals-template",
+  "version": 1,
+  "revision": 1,
+  "id": "my-first-template",
+  "name": "我的生写真清单",
+  "imageResourceType": "baseUrl",
+  "imageBaseUrl": {
+    "root": "https://raw.githubusercontent.com/speedofyouth/pinkkakepink/refs/heads/main",
+    "format": "jpg"
+  },
+  "members": [
+    { "id": "my-idol", "name": "中嶋優月" }
+  ],
+  "collections": [
+    {
+      "id": "ai-must-be-mv-dress",
+      "name": "愛MUST BE MV ドレス",
+      "items": [
+        { "id": "yori", "member": "my-idol", "name": "近景" },
+        { "id": "chuu", "member": "my-idol", "name": "中景" },
+        { "id": "hiki", "member": "my-idol", "name": "远景" },
+        { "id": "suwari", "member": "my-idol", "name": "坐姿" }
+      ]
+    }
+  ]
+}
