@@ -1,7 +1,7 @@
 {
   "magic": "my-ideals-template",
   "version": 1,
-  "revision": 2,
+  "revision": 3,
   "id": "my-first-template",
   "name": "我的生写真清单",
   "imageResourceType": "baseUrl",
@@ -18,7 +18,7 @@
       "name": "愛MUST BE MV ドレス",
       "items": [
         { "id": "yori", "member": "my-idol", "name": "ヨリ" },
-        { "id": "chuu", "member": "my-idol", "name": "チュウ },
+        { "id": "chuu", "member": "my-idol", "name": "チュウ" },
         { "id": "hiki", "member": "my-idol", "name": "ヒキ" },
         { "id": "suwari", "member": "my-idol", "name": "座り" }
       ]
