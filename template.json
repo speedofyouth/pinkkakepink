@@ -1,7 +1,7 @@
 {
   "magic": "my-ideals-template",
   "version": 1,
-  "revision": 6,
+  "revision": 7,
   "id": "my-first-template",
   "name": "我的生写真清单",
   "imageResourceType": "baseUrl",
@@ -15,7 +15,7 @@
   "collections": [
     {
       "id": "sakuratsuki-seifuku",
-      "name": "桜月 制服",
+      "name": "桜月 制服 2023/2/15",
       "items": [
         { "id": "yori", "member": "my-idol", "name": "ヨリ", "image": "https://raw.githubusercontent.com/speedofyouth/pinkkakepink/refs/heads/main/sakuratsuki-seifuku/yori.png" },
         { "id": "chuu", "member": "my-idol", "name": "チュウ", "image": "https://raw.githubusercontent.com/speedofyouth/pinkkakepink/refs/heads/main/sakuratsuki-seifuku/chuu.png" },
@@ -25,7 +25,7 @@
     },
     {
       "id": "ai-must-be-mv-dress",
-      "name": "愛MUST BE MV ドレス",
+      "name": "愛MUST BE MV ドレス 2026/11/26",
       "items": [
         { "id": "yori", "member": "my-idol", "name": "ヨリ" },
         { "id": "chuu", "member": "my-idol", "name": "チュウ" },
