@@ -1,9 +1,9 @@
 {
   "magic": "my-ideals-template",
   "version": 1,
-  "revision": 10,
+  "revision": 11,
   "id": "skrzk-yuuzu",
-  "name": "櫻坂46 中嶋優月,
+  "name": "櫻坂46 中嶋優月",
   "imageResourceType": "baseUrl",
   "imageBaseUrl": {
     "root": "https://raw.githubusercontent.com/speedofyouth/pinkkakepink/refs/heads/main",
